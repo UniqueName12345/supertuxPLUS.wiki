@@ -1,0 +1,1 @@
+Welcome to the supertuxPLUS wiki! This is a joke addon for SuperTux that changes stuff that totally needed to change. Like, a new logo!
